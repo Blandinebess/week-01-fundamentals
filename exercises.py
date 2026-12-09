@@ -10,8 +10,7 @@ def c_to_f(celsius):
 
     Example: c_to_f(100) -> 212.0
     """
-    # TODO
-    raise NotImplementedError
+    return (celsius * 9 / 5) + 32
 
 
 def f_to_c(fahrenheit):
@@ -19,8 +18,7 @@ def f_to_c(fahrenheit):
 
     Example: f_to_c(32) -> 0.0
     """
-    # TODO
-    raise NotImplementedError
+    return (fahrenheit - 32) * 5 / 9
 
 
 def receipt_total(subtotal, tax_rate, tip_rate):
@@ -31,8 +29,8 @@ def receipt_total(subtotal, tax_rate, tip_rate):
 
     Example: receipt_total(100, 0.08, 0.15) -> 123.0
     """
-    # TODO
-    raise NotImplementedError
+    total = subtotal + (subtotal * tax_rate) + (subtotal * tip_rate)
+    return round(total, 2)
 
 
 def initials(full_name):
@@ -42,8 +40,7 @@ def initials(full_name):
 
     Example: initials("Rene Kouakou") -> "R.K."
     """
-    # TODO
-    raise NotImplementedError
+    return "".join(f"{part[0].upper()}." for part in full_name.split())
 
 
 def reverse_word(word):
@@ -51,8 +48,7 @@ def reverse_word(word):
 
     Example: reverse_word("python") -> "nohtyp"
     """
-    # TODO
-    raise NotImplementedError
+    return word[::-1]
 
 
 def count_vowels(text):
@@ -62,5 +58,12 @@ def count_vowels(text):
 
     Example: count_vowels("Hello") -> 2
     """
-    # TODO
-    raise NotImplementedError
+    vowels = set("aeiouAEIOU")
+    return sum(1 for ch in text if ch in vowels)
+
+
+if __name__ == "__main__":
+    temp_input = input("Enter temperature in Celsius: ")
+    celsius_value = float(temp_input)
+    fahrenheit_value = c_to_f(celsius_value)
+    print(f"{celsius_value:.1f}°C is {fahrenheit_value:.1f}°F")

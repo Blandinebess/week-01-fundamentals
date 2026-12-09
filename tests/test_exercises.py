@@ -16,7 +16,6 @@ from exercises import (
     reverse_word,
 )
 
-
 # --- Temperature converter -------------------------------------------------
 
 def test_c_to_f_freezing():
