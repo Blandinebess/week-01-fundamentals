@@ -38,7 +38,7 @@ def initials(full_name):
 
     Use the first letter of each word, in upper case.
 
-    Example: initials("Rene Kouakou") -> "R.K."
+    Example: initials("Blandine Zongo") -> "B.Z."
     """
     return "".join(f"{part[0].upper()}." for part in full_name.split())
 
